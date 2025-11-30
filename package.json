@@ -1,0 +1,9 @@
+{
+  "name": "crash-realtime-analyzer",
+  "version": "1.0.0",
+  "description": "Real-time Crash Analyzer",
+  "main": "index.js",
+  "dependencies": {
+    "ws": "^8.13.0"
+  }
+}
